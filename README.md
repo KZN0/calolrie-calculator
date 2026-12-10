@@ -4,7 +4,7 @@
    1. Gender (M/F)
    2. Goal cut, maintain, or gain (C/M/G)
    3. Age (years), weight (kg), and height (cm)
-   4. Activity level** (1-5):
+   4. Activity level (1-5):
       - 1 = little or no exercise
       - 2 = light exercise, 1-3 days a week
       - 3 = moderate exercise, 3-5 days a week
